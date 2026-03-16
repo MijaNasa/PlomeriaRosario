@@ -1,0 +1,89 @@
+:root {
+  --primary: #003366; /* Dark Blue */
+  --secondary: #ffffff; /* White */
+  --accent: #f0f0f0; /* Light Gray */
+  --text-main: #333333;
+  --text-muted: #666666;
+  --emergency: #cc0000; /* For emergency highlights if needed, though primary is dark blue */
+  --success: #28a745; /* WhatsApp green */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--text-main);
+  line-height: 1.6;
+  background-color: var(--secondary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+section {
+  padding: 5rem 1.5rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transition);
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--secondary);
+}
+
+.btn-primary:hover {
+  background-color: #004080;
+}
+
+.btn-success {
+  background-color: var(--success);
+  color: var(--secondary);
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  background-color: var(--primary);
+  color: var(--secondary);
+}
+
+.text-center { text-align: center; }
+
+@media (max-width: 768px) {
+  section {
+    padding: 3rem 1rem;
+  }
+}
